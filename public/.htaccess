@@ -1,0 +1,82 @@
+# ==========================================================================
+# Times Square Arcade Group — Apache config for BigRock Linux hosting
+# Upload together with the rest of /dist into public_html
+# ==========================================================================
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # --- Force HTTPS (enable once the SSL certificate is active in cPanel) ---
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # --- Optional: force www (or swap to strip it) ---
+  # RewriteCond %{HTTP_HOST} !^www\. [NC]
+  # RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # --- Old WordPress brochure links -> new locations ---
+  RewriteRule ^wp-content/uploads/2025/07/TIMES-MARVEL-BROCHURE\.pdf$ /media/brochures/times-marvel-brochure.pdf [R=301,L,NC]
+  RewriteRule ^wp-content/uploads/2026/01/Times-Trinity-Brochure\.pdf$ /media/brochures/times-trinity-brochure.pdf [R=301,L,NC]
+  RewriteRule ^wp-content/uploads/2026/06/BLUE-HEVAN_BRO_FINAL\.pdf$ /media/brochures/blue-haven-brochure.pdf [R=301,L,NC]
+  RewriteRule ^wp-content/uploads/2025/07/Times_104_Brochure\.pdf$ /media/brochures/times-104-brochure.pdf [R=301,L,NC]
+  RewriteRule ^wp-content/uploads/2025/07/Times-40\.pdf$ /media/brochures/times-40-brochure.pdf [R=301,L,NC]
+  RewriteRule ^wp-content/uploads/2025/07/Times-Corporate-Park\.pdf$ /media/brochures/times-corporate-park-brochure.pdf [R=301,L,NC]
+  RewriteRule ^wp-content/uploads/2025/07/Times-Square-Grand\.pdf$ /media/brochures/times-square-grand-brochure.pdf [R=301,L,NC]
+  RewriteRule ^wp-admin/?(.*)$ / [R=301,L]
+  RewriteRule ^wp-login\.php$ / [R=301,L]
+
+  # --- Old WordPress pages with trailing slashes -> clean URLs ---
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # --- Single-page app: serve index.html for every route that isn't a file ---
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+# --- Compression ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+# --- Browser caching ---
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/json "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Hashed build assets (e.g. index-AbC123xY.js) never change
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+AddType image/webp .webp
+
+# --- Protect sensitive files ---
+<FilesMatch "\.(env|log|csv|ini|sh|sql|md)$">
+  Require all denied
+</FilesMatch>

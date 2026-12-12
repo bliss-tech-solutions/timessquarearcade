@@ -1,0 +1,856 @@
+{
+ "projects": {
+  "times-trinity": {
+   "hero": {
+    "src": "/media/projects/times-trinity/hero.webp",
+    "w": 2400,
+    "h": 1800,
+    "thumb": "/media/projects/times-trinity/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-trinity/gallery/01.webp",
+     "w": 2000,
+     "h": 1500,
+     "thumb": "/media/projects/times-trinity/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/02.webp",
+     "w": 1600,
+     "h": 941,
+     "thumb": "/media/projects/times-trinity/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/03.webp",
+     "w": 1200,
+     "h": 1600,
+     "thumb": "/media/projects/times-trinity/gallery/03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/04.webp",
+     "w": 1600,
+     "h": 1600,
+     "thumb": "/media/projects/times-trinity/gallery/04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/05.webp",
+     "w": 1600,
+     "h": 960,
+     "thumb": "/media/projects/times-trinity/gallery/05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/06.webp",
+     "w": 1600,
+     "h": 960,
+     "thumb": "/media/projects/times-trinity/gallery/06-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/07.webp",
+     "w": 1600,
+     "h": 900,
+     "thumb": "/media/projects/times-trinity/gallery/07-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/08.webp",
+     "w": 1600,
+     "h": 941,
+     "thumb": "/media/projects/times-trinity/gallery/08-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/09.webp",
+     "w": 1600,
+     "h": 1142,
+     "thumb": "/media/projects/times-trinity/gallery/09-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/10.webp",
+     "w": 1600,
+     "h": 900,
+     "thumb": "/media/projects/times-trinity/gallery/10-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/11.webp",
+     "w": 1600,
+     "h": 902,
+     "thumb": "/media/projects/times-trinity/gallery/11-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/12.webp",
+     "w": 1600,
+     "h": 944,
+     "thumb": "/media/projects/times-trinity/gallery/12-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/13.webp",
+     "w": 1600,
+     "h": 902,
+     "thumb": "/media/projects/times-trinity/gallery/13-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/14.webp",
+     "w": 1600,
+     "h": 889,
+     "thumb": "/media/projects/times-trinity/gallery/14-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/15.webp",
+     "w": 1600,
+     "h": 900,
+     "thumb": "/media/projects/times-trinity/gallery/15-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/16.webp",
+     "w": 1600,
+     "h": 900,
+     "thumb": "/media/projects/times-trinity/gallery/16-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/gallery/17.webp",
+     "w": 1600,
+     "h": 848,
+     "thumb": "/media/projects/times-trinity/gallery/17-sm.webp"
+    }
+   ],
+   "plans": [
+    {
+     "src": "/media/projects/times-trinity/plans/plan-01.webp",
+     "w": 826,
+     "h": 1490,
+     "thumb": "/media/projects/times-trinity/plans/plan-01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/plans/plan-02.webp",
+     "w": 826,
+     "h": 1490,
+     "thumb": "/media/projects/times-trinity/plans/plan-02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/plans/plan-03.webp",
+     "w": 826,
+     "h": 1490,
+     "thumb": "/media/projects/times-trinity/plans/plan-03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/plans/plan-04.webp",
+     "w": 826,
+     "h": 1490,
+     "thumb": "/media/projects/times-trinity/plans/plan-04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/plans/plan-05.webp",
+     "w": 826,
+     "h": 1490,
+     "thumb": "/media/projects/times-trinity/plans/plan-05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/plans/plan-06.webp",
+     "w": 826,
+     "h": 1490,
+     "thumb": "/media/projects/times-trinity/plans/plan-06-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/plans/plan-07.webp",
+     "w": 826,
+     "h": 1444,
+     "thumb": "/media/projects/times-trinity/plans/plan-07-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-trinity/plans/plan-08.webp",
+     "w": 826,
+     "h": 1444,
+     "thumb": "/media/projects/times-trinity/plans/plan-08-sm.webp"
+    }
+   ],
+   "brochure": "/media/brochures/times-trinity-brochure.pdf",
+   "rera": "/media/rera/times-trinity-rera.pdf"
+  },
+  "times-marvel": {
+   "hero": {
+    "src": "/media/projects/times-marvel/hero.webp",
+    "w": 2400,
+    "h": 1500,
+    "thumb": "/media/projects/times-marvel/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-marvel/gallery/01.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/02.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/03.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/04.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/05.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/06.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/06-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/07.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/07-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/08.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/08-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/09.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/09-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/10.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-marvel/gallery/10-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/gallery/11.webp",
+     "w": 2000,
+     "h": 1250,
+     "thumb": "/media/projects/times-marvel/gallery/11-sm.webp"
+    }
+   ],
+   "plans": [
+    {
+     "src": "/media/projects/times-marvel/plans/plan-01.webp",
+     "w": 1379,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-02.webp",
+     "w": 1387,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-03.webp",
+     "w": 1387,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-04.webp",
+     "w": 1388,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-05.webp",
+     "w": 1388,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-06.webp",
+     "w": 1388,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-06-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-07.webp",
+     "w": 1388,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-07-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-08.webp",
+     "w": 1387,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-08-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-marvel/plans/plan-09.webp",
+     "w": 1387,
+     "h": 2550,
+     "thumb": "/media/projects/times-marvel/plans/plan-09-sm.webp"
+    }
+   ],
+   "brochure": "/media/brochures/times-marvel-brochure.pdf",
+   "rera": "/media/rera/times-marvel-rera.webp"
+  },
+  "blue-haven": {
+   "hero": {
+    "src": "/media/projects/blue-haven/hero.webp",
+    "w": 2400,
+    "h": 1120,
+    "thumb": "/media/projects/blue-haven/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/blue-haven/gallery/01.webp",
+     "w": 2000,
+     "h": 934,
+     "thumb": "/media/projects/blue-haven/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/02.webp",
+     "w": 2000,
+     "h": 1066,
+     "thumb": "/media/projects/blue-haven/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/03.webp",
+     "w": 2000,
+     "h": 1067,
+     "thumb": "/media/projects/blue-haven/gallery/03-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/04.webp",
+     "w": 2000,
+     "h": 1067,
+     "thumb": "/media/projects/blue-haven/gallery/04-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/05.webp",
+     "w": 2000,
+     "h": 1028,
+     "thumb": "/media/projects/blue-haven/gallery/05-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/06.webp",
+     "w": 2000,
+     "h": 1066,
+     "thumb": "/media/projects/blue-haven/gallery/06-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/07.webp",
+     "w": 2000,
+     "h": 1067,
+     "thumb": "/media/projects/blue-haven/gallery/07-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/08.webp",
+     "w": 2000,
+     "h": 1067,
+     "thumb": "/media/projects/blue-haven/gallery/08-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/09.webp",
+     "w": 2000,
+     "h": 1349,
+     "thumb": "/media/projects/blue-haven/gallery/09-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/10.webp",
+     "w": 2000,
+     "h": 1067,
+     "thumb": "/media/projects/blue-haven/gallery/10-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/11.webp",
+     "w": 2000,
+     "h": 1067,
+     "thumb": "/media/projects/blue-haven/gallery/11-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/gallery/12.webp",
+     "w": 2000,
+     "h": 1067,
+     "thumb": "/media/projects/blue-haven/gallery/12-sm.webp"
+    }
+   ],
+   "plans": [
+    {
+     "src": "/media/projects/blue-haven/plans/plan-01.webp",
+     "w": 2200,
+     "h": 1110,
+     "thumb": "/media/projects/blue-haven/plans/plan-01-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/plans/plan-02.webp",
+     "w": 2200,
+     "h": 752,
+     "thumb": "/media/projects/blue-haven/plans/plan-02-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/plans/plan-03.webp",
+     "w": 2200,
+     "h": 1110,
+     "thumb": "/media/projects/blue-haven/plans/plan-03-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/plans/plan-04.webp",
+     "w": 2200,
+     "h": 1110,
+     "thumb": "/media/projects/blue-haven/plans/plan-04-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/plans/plan-05.webp",
+     "w": 2200,
+     "h": 1110,
+     "thumb": "/media/projects/blue-haven/plans/plan-05-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/plans/plan-06.webp",
+     "w": 2200,
+     "h": 1110,
+     "thumb": "/media/projects/blue-haven/plans/plan-06-sm.webp"
+    },
+    {
+     "src": "/media/projects/blue-haven/plans/plan-07.webp",
+     "w": 2200,
+     "h": 1110,
+     "thumb": "/media/projects/blue-haven/plans/plan-07-sm.webp"
+    }
+   ],
+   "brochure": "/media/brochures/blue-haven-brochure.pdf",
+   "rera": null
+  },
+  "times-corporate-park": {
+   "hero": {
+    "src": "/media/projects/times-corporate-park/hero.webp",
+    "w": 2400,
+    "h": 1600,
+    "thumb": "/media/projects/times-corporate-park/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-corporate-park/gallery/01.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-corporate-park/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-corporate-park/gallery/02.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-corporate-park/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-corporate-park/gallery/03.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-corporate-park/gallery/03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-corporate-park/gallery/04.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-corporate-park/gallery/04-sm.webp"
+    }
+   ],
+   "plans": [
+    {
+     "src": "/media/projects/times-corporate-park/plans/plan-01.webp",
+     "w": 1500,
+     "h": 1500,
+     "thumb": "/media/projects/times-corporate-park/plans/plan-01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-corporate-park/plans/plan-02.webp",
+     "w": 1500,
+     "h": 1500,
+     "thumb": "/media/projects/times-corporate-park/plans/plan-02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-corporate-park/plans/plan-03.webp",
+     "w": 1500,
+     "h": 1800,
+     "thumb": "/media/projects/times-corporate-park/plans/plan-03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-corporate-park/plans/plan-04.webp",
+     "w": 2200,
+     "h": 1822,
+     "thumb": "/media/projects/times-corporate-park/plans/plan-04-sm.webp"
+    }
+   ],
+   "brochure": "/media/brochures/times-corporate-park-brochure.pdf",
+   "rera": "/media/rera/times-corporate-park-rera.webp"
+  },
+  "times-square-grand": {
+   "hero": {
+    "src": "/media/projects/times-square-grand/hero.webp",
+    "w": 2400,
+    "h": 1600,
+    "thumb": "/media/projects/times-square-grand/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-square-grand/gallery/01.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-square-grand/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-grand/gallery/02.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-square-grand/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-grand/gallery/03.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-square-grand/gallery/03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-grand/gallery/04.webp",
+     "w": 2000,
+     "h": 1333,
+     "thumb": "/media/projects/times-square-grand/gallery/04-sm.webp"
+    }
+   ],
+   "plans": [
+    {
+     "src": "/media/projects/times-square-grand/plans/plan-01.webp",
+     "w": 2200,
+     "h": 1589,
+     "thumb": "/media/projects/times-square-grand/plans/plan-01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-grand/plans/plan-02.webp",
+     "w": 2200,
+     "h": 1589,
+     "thumb": "/media/projects/times-square-grand/plans/plan-02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-grand/plans/plan-03.webp",
+     "w": 2200,
+     "h": 1589,
+     "thumb": "/media/projects/times-square-grand/plans/plan-03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-grand/plans/plan-04.webp",
+     "w": 2200,
+     "h": 1589,
+     "thumb": "/media/projects/times-square-grand/plans/plan-04-sm.webp"
+    }
+   ],
+   "brochure": "/media/brochures/times-square-grand-brochure.pdf",
+   "rera": "/media/rera/times-square-grand-rera.webp"
+  },
+  "times-square-arcade": {
+   "hero": {
+    "src": "/media/projects/times-square-arcade/hero.webp",
+    "w": 2400,
+    "h": 1500,
+    "thumb": "/media/projects/times-square-arcade/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-square-arcade/gallery/01.webp",
+     "w": 1500,
+     "h": 1000,
+     "thumb": "/media/projects/times-square-arcade/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-arcade/gallery/02.webp",
+     "w": 1500,
+     "h": 1000,
+     "thumb": "/media/projects/times-square-arcade/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-arcade/gallery/03.webp",
+     "w": 1500,
+     "h": 1000,
+     "thumb": "/media/projects/times-square-arcade/gallery/03-sm.webp"
+    }
+   ],
+   "plans": [],
+   "brochure": null,
+   "rera": null
+  },
+  "times-square-arcade-ii": {
+   "hero": {
+    "src": "/media/projects/times-square-arcade-ii/hero.webp",
+    "w": 2400,
+    "h": 1500,
+    "thumb": "/media/projects/times-square-arcade-ii/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-square-arcade-ii/gallery/01.webp",
+     "w": 1500,
+     "h": 1000,
+     "thumb": "/media/projects/times-square-arcade-ii/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-arcade-ii/gallery/02.webp",
+     "w": 1500,
+     "h": 1000,
+     "thumb": "/media/projects/times-square-arcade-ii/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-square-arcade-ii/gallery/03.webp",
+     "w": 1500,
+     "h": 1000,
+     "thumb": "/media/projects/times-square-arcade-ii/gallery/03-sm.webp"
+    }
+   ],
+   "plans": [],
+   "brochure": null,
+   "rera": null
+  },
+  "times-104": {
+   "hero": {
+    "src": "/media/projects/times-104/hero.webp",
+    "w": 2400,
+    "h": 1500,
+    "thumb": "/media/projects/times-104/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-104/gallery/01.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/02.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/03.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/04.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/05.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/06.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/06-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/07.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/07-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/08.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/08-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/gallery/09.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-104/gallery/09-sm.webp"
+    }
+   ],
+   "plans": [
+    {
+     "src": "/media/projects/times-104/plans/plan-01.webp",
+     "w": 2200,
+     "h": 2078,
+     "thumb": "/media/projects/times-104/plans/plan-01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/plans/plan-02.webp",
+     "w": 2200,
+     "h": 2078,
+     "thumb": "/media/projects/times-104/plans/plan-02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/plans/plan-03.webp",
+     "w": 2200,
+     "h": 2078,
+     "thumb": "/media/projects/times-104/plans/plan-03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/plans/plan-04.webp",
+     "w": 2200,
+     "h": 2078,
+     "thumb": "/media/projects/times-104/plans/plan-04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/plans/plan-05.webp",
+     "w": 1626,
+     "h": 2285,
+     "thumb": "/media/projects/times-104/plans/plan-05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/plans/plan-06.webp",
+     "w": 1626,
+     "h": 2285,
+     "thumb": "/media/projects/times-104/plans/plan-06-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-104/plans/plan-07.webp",
+     "w": 1626,
+     "h": 2285,
+     "thumb": "/media/projects/times-104/plans/plan-07-sm.webp"
+    }
+   ],
+   "brochure": "/media/brochures/times-104-brochure.pdf",
+   "rera": "/media/rera/times-104-rera.webp"
+  },
+  "times-40": {
+   "hero": {
+    "src": "/media/projects/times-40/hero.webp",
+    "w": 2400,
+    "h": 1400,
+    "thumb": "/media/projects/times-40/hero-sm.webp"
+   },
+   "gallery": [
+    {
+     "src": "/media/projects/times-40/gallery/01.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/02.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/03.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/04.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/05.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/06.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/06-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/07.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/07-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/08.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/08-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/gallery/09.webp",
+     "w": 1600,
+     "h": 1200,
+     "thumb": "/media/projects/times-40/gallery/09-sm.webp"
+    }
+   ],
+   "plans": [
+    {
+     "src": "/media/projects/times-40/plans/plan-01.webp",
+     "w": 2200,
+     "h": 1566,
+     "thumb": "/media/projects/times-40/plans/plan-01-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/plans/plan-02.webp",
+     "w": 2200,
+     "h": 1566,
+     "thumb": "/media/projects/times-40/plans/plan-02-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/plans/plan-03.webp",
+     "w": 2200,
+     "h": 1566,
+     "thumb": "/media/projects/times-40/plans/plan-03-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/plans/plan-04.webp",
+     "w": 2200,
+     "h": 1566,
+     "thumb": "/media/projects/times-40/plans/plan-04-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/plans/plan-05.webp",
+     "w": 2200,
+     "h": 1566,
+     "thumb": "/media/projects/times-40/plans/plan-05-sm.webp"
+    },
+    {
+     "src": "/media/projects/times-40/plans/plan-06.webp",
+     "w": 2200,
+     "h": 1566,
+     "thumb": "/media/projects/times-40/plans/plan-06-sm.webp"
+    }
+   ],
+   "brochure": "/media/brochures/times-40-brochure.pdf",
+   "rera": "/media/rera/times-40-rera.webp"
+  }
+ },
+ "extra": {
+  "merit-1": {
+   "src": "/media/site/merit-1.webp",
+   "w": 645,
+   "h": 735,
+   "thumb": "/media/site/merit-1-sm.webp"
+  },
+  "merit-2": {
+   "src": "/media/site/merit-2.webp",
+   "w": 425,
+   "h": 720,
+   "thumb": "/media/site/merit-2-sm.webp"
+  },
+  "lifestyle-1": {
+   "src": "/media/site/lifestyle-1.webp",
+   "w": 1290,
+   "h": 602,
+   "thumb": "/media/site/lifestyle-1-sm.webp"
+  },
+  "lifestyle-2": {
+   "src": "/media/site/lifestyle-2.webp",
+   "w": 1290,
+   "h": 602,
+   "thumb": "/media/site/lifestyle-2-sm.webp"
+  }
+ }
+}
